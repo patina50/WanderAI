@@ -1,0 +1,47 @@
+{
+  "name": "wanderai",
+  "version": "1.0.0",
+  "description": "AI-Powered Travel Planner",
+  "scripts": {
+    "dev": "next dev",
+    "dev:sandbox": "next dev -H 0.0.0.0 -p 3000",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "clean-port": "fuser -k 3000/tcp 2>/dev/null || true",
+    "test": "curl http://localhost:3000"
+  },
+  "dependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^12.5.0",
+    "country-flag-icons": "^1.6.4",
+    "date-fns": "^3.6.0",
+    "html2canvas": "^1.4.1",
+    "jsonwebtoken": "^9.0.2",
+    "jspdf": "^2.5.2",
+    "jspdf-autotable": "^5.0.2",
+    "lucide-react": "^0.363.0",
+    "next": "^14.2.0",
+    "openai": "^4.28.0",
+    "pg": "^8.11.5",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "react-hook-form": "^7.51.0",
+    "zustand": "^4.5.2"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/jsonwebtoken": "^9.0.6",
+    "@types/node": "^20.11.0",
+    "@types/pg": "^8.11.5",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "autoprefixer": "^10.4.0",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "^14.2.0",
+    "postcss": "^8.4.0",
+    "tailwindcss": "^3.4.0",
+    "typescript": "^5.4.0"
+  }
+}
